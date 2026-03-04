@@ -1,0 +1,17 @@
+{
+  "account_id": "VIT_VELLORE",
+  "version": "v3",
+  "business_hours": {
+    "days": "Mon-Fri",
+    "start": "09:00",
+    "end": "20:00",
+    "timezone": "EST"
+  },
+  "emergency_definition": [
+    "Gas leaks"
+  ],
+  "call_transfer_rules": {
+    "fallback_action": "Send SMS to owner"
+  },
+  "knowledge_base": null
+}

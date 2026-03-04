@@ -1,0 +1,60 @@
+{
+  "name": "clara demo v1",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -368,
+        -160
+      ],
+      "id": "b39fa1f0-a6bd-407d-8fae-4de98391410b",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5000/process-demo",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"filepath\": \"dataset/demo_calls/demo1.txt\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -160,
+        -160
+      ],
+      "id": "3d3fa5cb-fc86-4ff2-9464-b998b222d3df",
+      "name": "HTTP Request"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "c2e00f7f-2f54-4be9-a27d-1d23f281117b",
+  "meta": {
+    "instanceId": "52151b049f3cb4a0b760e70ddf4a8ec8dd5d5406c30a0685db2191c1f144efd0"
+  },
+  "id": "nmtVJV72Ryd06yab",
+  "tags": []
+}

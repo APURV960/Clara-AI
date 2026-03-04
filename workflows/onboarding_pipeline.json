@@ -1,0 +1,73 @@
+{
+  "name": "Clara->vn",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1184,
+        -432
+      ],
+      "id": "9723c864-5391-4440-b709-effddfbe2054",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        0,
+        0
+      ],
+      "id": "299741b4-e3d1-4614-b820-2d248721b94c",
+      "name": "Filter"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5000/process-onboarding",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"filepath\": \"dataset/onboarding_calls/onboarding2.txt\",\n  \"account_id\": \"VIT_VELLORE\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -976,
+        -432
+      ],
+      "id": "f09aa14c-a77a-4978-88a0-488965311be7",
+      "name": "HTTP Request"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "ebda0f57-a440-4ab6-b353-3ef538c2f937",
+  "meta": {
+    "instanceId": "52151b049f3cb4a0b760e70ddf4a8ec8dd5d5406c30a0685db2191c1f144efd0"
+  },
+  "id": "jB4sVqKN1KcrjnQZ",
+  "tags": []
+}

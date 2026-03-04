@@ -1,0 +1,3 @@
+Hi, we want to update business hours to 7 AM to 6 PM IST.
+Emergency now also includes burst pipes.
+After hours, if transfer fails, send SMS to owner.

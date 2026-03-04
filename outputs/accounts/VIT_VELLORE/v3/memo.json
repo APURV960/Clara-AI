@@ -1,0 +1,22 @@
+{
+  "account_id": "VIT_VELLORE",
+  "company_name": "VIT Vellore",
+  "business_hours": {
+    "days": "Mon-Fri",
+    "start": "09:00",
+    "end": "20:00",
+    "timezone": "EST"
+  },
+  "office_address": "123 Main Street, Boston",
+  "services_supported": [
+    "Drain cleaning",
+    "Water heater repair"
+  ],
+  "emergency_definition": [
+    "Gas leaks"
+  ],
+  "questions_or_unknowns": [],
+  "call_transfer_rules": {
+    "fallback_action": "Send SMS to owner"
+  }
+}

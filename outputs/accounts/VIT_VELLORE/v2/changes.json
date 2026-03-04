@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-03-04T12:10:55.868634",
+  "account_id": "VIT_VELLORE",
+  "base_version": "v1",
+  "new_version": "v2",
+  "changes": {
+    "business_hours": {
+      "start": "07:00",
+      "end": "18:00",
+      "timezone": "EST"
+    },
+    "emergency_definition": [
+      "Burst pipes"
+    ],
+    "call_transfer_rules": {
+      "fallback_action": "Send SMS to owner"
+    }
+  }
+}
